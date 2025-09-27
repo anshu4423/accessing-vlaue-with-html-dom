@@ -1,0 +1,81 @@
+<html>
+
+    <head>
+        <title>DOM!!!</title>
+    </head>
+
+    <body>
+        <h1 id="0ne">welcome</h1>
+        <p>THIS IS THE WELCOME MESSAGE.</p>
+        <h2>TECHNOLOGY</h2>
+        <p>THIS IS THE TECHNOLOGY SECTION.</p>
+        <script>
+            var text = document.getElementById("one").innerHTML; alert("THE FIRST HESDING IS " + TEXT);
+        </script>
+    </body>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LOGIN FORM</title>
+        <link rel="stylesheet" href="style.css"> 
+</head>
+
+    <body>
+        <h1>REAL TIME VALIDATON USING JS</h1>
+        <hr>
+        <form id="loginform" onsubmit="validate(event)">
+            <!-- FIELDSET GRUOPS RELATED ELEMENTS IN A FORM -->
+             <fieldset>
+
+                <!-- EMAIL INPUT FIELD -->
+                <div>
+                    <label for="email">EMAIL:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <!-- PASSWORD INPUT FIELD WITH A MINIMUM LENGTH REQUIREMENT -->
+                 <div>
+                    <label for="password">PASSWORD</label>
+                    <!-- minlenght attribute ensures the password is at least 8 characters long -->
+                    <input type="password" id="password" name="password" minlength="8">
+                 </div>
+
+                 <!-- Age input field with minimum and maximum value requirements -->
+                <div>
+                    <label for="age">AGE:</label>
+                    <!-- min and max attributes define the acceptable range of ages -->
+                     <input type="number" id="age" name="age" min="1o" max="100">
+                </div>
+                
+                <!-- company input field -->
+                 <div>
+                    <label for="name">COMPANY</label>
+                    <input type="name" id="name" name="name">
+                 </div>
+                
+                <!-- phone number input field -->
+                 <div>
+                    <label for="number">PHONE NUMBER</label>
+                    <input type="number" id="number" name="number">
+                 </div>
+
+                <!-- adderess input field -->
+                 <div>
+                    <label for="details">ADDERESS DETAILS</label>
+                    <input type="details" id="details" name="details">
+                 </div>
+                 
+                <!-- Sumbit button for the form -->
+                 <button type="submit">LOGIN</button>
+
+                </fieldset>
+        </form>
+
+        <!-- Div for displaying validation messages -->
+         <div id="messages"></div>
+
+        <!-- Link to the external javascript file -->
+         <script src="script.js"></script>
+    </body>
+</html>
